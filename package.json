@@ -1,0 +1,11 @@
+{
+  "license": "MIT",
+  "dependencies": {
+    "@types/node": "^24.6.1",
+    "amortizejs": "^1.0.3",
+    "dotenv": "^17.2.3",
+    "node-cron": "^4.1.0",
+    "tsx": "^4.20.3",
+    "typescript": "^5.9.3"
+  }
+}
